@@ -4,7 +4,7 @@ import static org.junit.Assert.*;
 public class BmiCalculatorTest {
     private final BmiCalculator c = new BmiCalculator();
 
-    // ---- calculateBmi ----
+
     @Test(expected = IllegalArgumentException.class)
     public void tc01_weightBelowMin() { c.calculateBmi(19.9, 170.0); }
 
@@ -23,7 +23,7 @@ public class BmiCalculatorTest {
     @Test
     public void tc06_valid() { assertEquals(20.8, c.calculateBmi(60.0, 170.0), 0.001); }
 
-    // ---- classify ----
+    
     @Test
     public void tc07_18_4() { assertEquals(BmiCategory.UNDERWEIGHT, c.classify(18.4)); }
 
